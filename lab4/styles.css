@@ -1,0 +1,214 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 500px;
+    width: 100%;
+    background: white;
+    border-radius: 30px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    padding: 30px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    color: #333;
+    font-size: 1.8em;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #666;
+    font-size: 0.85em;
+}
+
+/* Калькулятор */
+.calculator {
+    background: #f8f9fa;
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+/* Дисплей */
+.display {
+    background: #1e293b;
+    color: white;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: right;
+    word-wrap: break-word;
+    word-break: break-all;
+}
+
+.expression {
+    color: #94a3b8;
+    font-size: 1em;
+    min-height: 24px;
+    margin-bottom: 10px;
+}
+
+.result {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: white;
+}
+
+/* Сетка кнопок */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn {
+    padding: 20px;
+    font-size: 1.2em;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: white;
+    color: #333;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.number {
+    background: white;
+    color: #333;
+}
+
+.number:hover {
+    background: #e0e7ff;
+}
+
+.operator {
+    background: #667eea;
+    color: white;
+}
+
+.operator:hover {
+    background: #5a67d8;
+}
+
+.equals {
+    background: #10b981;
+    color: white;
+    grid-column: span 1;
+}
+
+.equals:hover {
+    background: #059669;
+}
+
+.clear {
+    background: #ef4444;
+    color: white;
+}
+
+.clear:hover {
+    background: #dc2626;
+}
+
+/* Информационная панель */
+.info {
+    margin-top: 20px;
+}
+
+.info h3 {
+    color: #333;
+    font-size: 1.1em;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.info-card {
+    background: #f1f5f9;
+    padding: 12px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.info-card strong {
+    display: block;
+    color: #667eea;
+    font-size: 0.85em;
+    margin-bottom: 5px;
+}
+
+.info-card small {
+    font-size: 0.7em;
+    color: #64748b;
+}
+
+/* Адаптивность */
+@media (max-width: 500px) {
+    .container {
+        padding: 20px;
+    }
+    
+    .btn {
+        padding: 15px;
+        font-size: 1em;
+    }
+    
+    .result {
+        font-size: 2em;
+    }
+    
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Анимация при нажатии */
+@keyframes press {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(0.95);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.btn:active {
+    animation: press 0.1s ease;
+}

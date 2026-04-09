@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Функциональный калькулятор | TypeScript + ФП</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🧮 Функциональный калькулятор</h1>
+            <p>TypeScript + Принципы функционального программирования</p>
+        </header>
+
+        <div class="calculator">
+            <!-- Дисплей -->
+            <div class="display">
+                <div class="expression" id="expression"></div>
+                <div class="result" id="result">0</div>
+            </div>
+
+            <!-- Кнопки -->
+            <div class="buttons">
+                <!-- Первый ряд -->
+                <button class="btn clear" data-action="clear">AC</button>
+                <button class="btn clear" data-action="delete">⌫</button>
+                <button class="btn operator" data-op="sqrt">√</button>
+                <button class="btn operator" data-op="/">÷</button>
+
+                <!-- Второй ряд -->
+                <button class="btn number" data-num="7">7</button>
+                <button class="btn number" data-num="8">8</button>
+                <button class="btn number" data-num="9">9</button>
+                <button class="btn operator" data-op="*">×</button>
+
+                <!-- Третий ряд -->
+                <button class="btn number" data-num="4">4</button>
+                <button class="btn number" data-num="5">5</button>
+                <button class="btn number" data-num="6">6</button>
+                <button class="btn operator" data-op="-">−</button>
+
+                <!-- Четвёртый ряд -->
+                <button class="btn number" data-num="1">1</button>
+                <button class="btn number" data-num="2">2</button>
+                <button class="btn number" data-num="3">3</button>
+                <button class="btn operator" data-op="+">+</button>
+
+                <!-- Пятый ряд -->
+                <button class="btn number" data-num="0">0</button>
+                <button class="btn number" data-num=".">.</button>
+                <button class="btn operator" data-op="^">xʸ</button>
+                <button class="btn equals" data-action="equals">=</button>
+            </div>
+        </div>
+
+        <div class="info">
+            <h3>📐 Функциональные особенности</h3>
+            <div class="info-grid">
+                <div class="info-card">
+                    <strong>Чистые функции</strong>
+                    <small>Все математические операции не имеют побочных эффектов</small>
+                </div>
+                <div class="info-card">
+                    <strong>Функции высшего порядка</strong>
+                    <small>Создание операторов через map, композиция функций</small>
+                </div>
+                <div class="info-card">
+                    <strong>Иммутабельность</strong>
+                    <small>Состояние не изменяется напрямую, только через чистые функции</small>
+                </div>
+                <div class="info-card">
+                    <strong>Типизация</strong>
+                    <small>Полная статическая типизация на TypeScript</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="compiled/calculator.js"></script>
+</body>
+</html>
